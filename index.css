@@ -9,9 +9,8 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
-  font-family: "Poppins", sans-serif;
-  color: white;
+  background: linear-gradient(135deg, #0f2027, #5a753c, #2c5364);
+  color: rgb(255, 255, 255);
 }
 
 .container {
@@ -22,6 +21,7 @@ body {
   box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
   width: 90%;
   max-width: 400px;
+  font-family:"Dancing Script";
 }
 
 h1 {
